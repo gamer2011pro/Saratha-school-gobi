@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Saratha Matriculation Higher Secondary School digital portal concept, Modachur, Gobichettipalayam.">
+  <title>Saratha School | Digital Campus</title>
+  <style>
+    :root{--navy:#071426;--navy2:#102945;--gold:#e8bd68;--cream:#f5f3ee;--ink:#142238;--muted:#68778b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+    button,a{font:inherit}a{color:inherit}
+    .intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:hidden;padding:26px;color:#fff;text-align:center;background:linear-gradient(90deg,#030d1de8,#06172d8c,#030d1de0),linear-gradient(0deg,#030d1d99,transparent 65%),url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2200&q=85') center/cover;transition:opacity .9s ease,visibility .9s ease}
+    .intro:after{content:"";position:absolute;inset:-4%;z-index:-1;background:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2200&q=85') center/cover;animation:zoom 20s ease-in-out infinite alternate}
+    @keyframes zoom{to{transform:scale(1.12)}}.intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+    .intro-inner{max-width:1000px;animation:rise 1.2s both}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+    .crest{width:76px;height:76px;margin:0 auto 20px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:40px Georgia;box-shadow:0 0 35px #e8bd6838}
+    .eyebrow{color:var(--gold);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:800}
+    h1{font:500 clamp(2.35rem,7vw,5.7rem)/1.08 Georgia,serif;margin:22px 0}
+    .gold-rule{height:2px;width:92px;background:var(--gold);margin:25px auto}
+    .intro p{line-height:1.7;color:#e2e9f2}.enter{margin-top:20px;padding:15px 30px;border:1px solid var(--gold);background:var(--gold);color:#111e30;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.25s}
+    .enter:hover{background:transparent;color:var(--gold);transform:translateY(-3px)}
+    .intro-credit{position:absolute;bottom:22px;left:0;right:0;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#dbe2ec}
+    .tpg{color:var(--gold);font-weight:900;letter-spacing:.14em}
+    header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:17px clamp(18px,5vw,68px);display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 8px 25px #07142622}
+    .brand{font:1.2rem Georgia;letter-spacing:.05em}.brand small{display:block;margin-top:5px;font:700 .62rem Inter,Arial;color:var(--gold);letter-spacing:.16em}
+    nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:#dbe4f0;font-size:.86rem}nav a:hover{color:var(--gold)}
+    main{max-width:1200px;margin:auto;padding:48px 22px 75px}
+    .hero{min-height:310px;border-radius:18px;padding:clamp(28px,5vw,58px);display:flex;align-items:center;color:white;background:linear-gradient(100deg,#071426f2,#0b2440bb),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .hero-content{max-width:680px}.hero h2{font:500 clamp(2rem,4.5vw,3.7rem)/1.12 Georgia;margin:14px 0}.hero p{color:#d7e1ed;line-height:1.75}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:44px 0 18px}.section-head h2{font:500 1.9rem Georgia;margin:0}.section-head span{color:var(--muted);font-size:.8rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .tile{background:#fff;border:1px solid #e5e9ef;border-radius:14px;padding:23px;text-decoration:none;box-shadow:0 8px 24px #0b20380a;transition:transform .2s,box-shadow .2s}
+    .tile:hover{transform:translateY(-5px);box-shadow:0 16px 32px #0b20381a}.ico{font-size:1.7rem;color:#b9873c}.tile h3{margin:12px 0 7px;font-size:1rem}.tile p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.55}
+    .notice{margin-top:25px;padding:17px 19px;border-left:4px solid #c99b4e;background:#fff8e9;color:#69542e;font-size:.9rem;line-height:1.65}
+    footer{background:#061326;color:#b6c2d2;text-align:center;padding:30px 18px;font-size:.82rem;line-height:1.8}
+    @media(max-width:680px){header{align-items:flex-start;flex-direction:column}nav{gap:14px}nav a{font-size:.8rem}.hero{min-height:280px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <section class="intro" id="intro">
+    <div class="intro-inner">
+      <div class="crest" aria-hidden="true">S</div>
+      <div class="eyebrow">Learning · Character · Excellence</div>
+      <h1>SARATHA MATRICULATION<br>HIGHER SECONDARY SCHOOL</h1>
+      <div class="gold-rule"></div>
+      <p>Modachur, Gobichettipalayam<br>Welcome to our digital campus</p>
+      <button class="enter" id="enterButton">Enter Website&nbsp; ↗</button>
+    </div>
+    <div class="intro-credit">A digital experience by <span class="tpg">TPG DEVELOPMENT</span> · TAMILAN PRO GAMEING</div>
+  </section>
+
+  <header>
+    <div class="brand">SARATHA SCHOOL<small>SCHOOL MANAGEMENT PORTAL</small></div>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#modules">ERP Modules</a><a href="#notice">Project Notice</a></nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Welcome to Saratha</div>
+        <h2>Every learner.<br>Every opportunity.</h2>
+        <p>A responsive digital portal concept for school administration, teachers, students and parents. Explore the proposed school ERP modules below.</p>
+      </div>
+    </section>
+
+    <div class="section-head" id="modules"><h2>School ERP Modules</h2><span>Portal preview</span></div>
+    <section class="grid">
+      <a class="tile" href="#" data-module="Admin Dashboard"><div class="ico">▦</div><h3>Admin Dashboard</h3><p>School overview and administration tools.</p></a>
+      <a class="tile" href="#" data-module="Student Management"><div class="ico">♙</div><h3>Student Management</h3><p>Student profiles, class and section records.</p></a>
+      <a class="tile" href="#" data-module="Teacher Portal"><div class="ico">✎</div><h3>Teacher Portal</h3><p>Teacher workspace and classroom tools.</p></a>
+      <a class="tile" href="#" data-module="Attendance"><div class="ico">✓</div><h3>Attendance</h3><p>Daily attendance interface for authorized staff.</p></a>
+      <a class="tile" href="#" data-module="Examinations and Results"><div class="ico">▤</div><h3>Examinations & Results</h3><p>Marks entry and report-card workflow.</p></a>
+      <a class="tile" href="#" data-module="Fees Management"><div class="ico">₹</div><h3>Fees Management</h3><p>Fee records and payment tracking interface.</p></a>
+      <a class="tile" href="#" data-module="Parent and Student Portal"><div class="ico">♡</div><h3>Parent & Student Portal</h3><p>Future space for approved family accounts.</p></a>
+      <a class="tile" href="#" data-module="Notices and Timetable"><div class="ico">▣</div><h3>Notices & Timetable</h3><p>School announcements and schedules.</p></a>
+    </section>
+    <div class="notice" id="notice"><strong>Development preview:</strong> This is a front-end HTML/CSS/JavaScript starter. The cards are demonstrations only; login, database, payments and real student records are not connected. Obtain written school approval and build a secure backend before live use. Replace the sample stock photos with school-approved photographs before publication.</div>
+  </main>
+
+  <footer>
+    SARATHA MATRICULATION HIGHER SECONDARY SCHOOL · MODACHUR, GOBICHETTIPALAYAM<br>
+    Designed & Developed by <span class="tpg">TPG DEVELOPMENT</span><br>
+    TAMILAN PRO GAMEING
+  </footer>
+  <script>
+    document.getElementById('enterButton').addEventListener('click',()=>document.getElementById('intro').classList.add('hide'));
+    document.querySelectorAll('[data-module]').forEach(card=>card.addEventListener('click',event=>{
+      event.preventDefault();
+      alert(card.dataset.module+' is a planned module. Secure login and backend features will be developed next.');
+    }));
+  </script>
+</body>
+</html>
