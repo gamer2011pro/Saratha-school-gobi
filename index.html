@@ -1,95 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071426">
-  <meta name="description" content="Saratha Matriculation Higher Secondary School digital portal concept, Modachur, Gobichettipalayam.">
-  <title>Saratha School | Digital Campus</title>
-  <style>
-    :root{--navy:#071426;--navy2:#102945;--gold:#e8bd68;--cream:#f5f3ee;--ink:#142238;--muted:#68778b}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
-    button,a{font:inherit}a{color:inherit}
-    .intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:hidden;padding:26px;color:#fff;text-align:center;background:linear-gradient(90deg,#030d1de8,#06172d8c,#030d1de0),linear-gradient(0deg,#030d1d99,transparent 65%),url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2200&q=85') center/cover;transition:opacity .9s ease,visibility .9s ease}
-    .intro:after{content:"";position:absolute;inset:-4%;z-index:-1;background:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2200&q=85') center/cover;animation:zoom 20s ease-in-out infinite alternate}
-    @keyframes zoom{to{transform:scale(1.12)}}.intro.hide{opacity:0;visibility:hidden;pointer-events:none}
-    .intro-inner{max-width:1000px;animation:rise 1.2s both}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
-    .crest{width:76px;height:76px;margin:0 auto 20px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:40px Georgia;box-shadow:0 0 35px #e8bd6838}
-    .eyebrow{color:var(--gold);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:800}
-    h1{font:500 clamp(2.35rem,7vw,5.7rem)/1.08 Georgia,serif;margin:22px 0}
-    .gold-rule{height:2px;width:92px;background:var(--gold);margin:25px auto}
-    .intro p{line-height:1.7;color:#e2e9f2}.enter{margin-top:20px;padding:15px 30px;border:1px solid var(--gold);background:var(--gold);color:#111e30;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.25s}
-    .enter:hover{background:transparent;color:var(--gold);transform:translateY(-3px)}
-    .intro-credit{position:absolute;bottom:22px;left:0;right:0;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#dbe2ec}
-    .tpg{color:var(--gold);font-weight:900;letter-spacing:.14em}
-    header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:17px clamp(18px,5vw,68px);display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 8px 25px #07142622}
-    .brand{font:1.2rem Georgia;letter-spacing:.05em}.brand small{display:block;margin-top:5px;font:700 .62rem Inter,Arial;color:var(--gold);letter-spacing:.16em}
-    nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:#dbe4f0;font-size:.86rem}nav a:hover{color:var(--gold)}
-    main{max-width:1200px;margin:auto;padding:48px 22px 75px}
-    .hero{min-height:310px;border-radius:18px;padding:clamp(28px,5vw,58px);display:flex;align-items:center;color:white;background:linear-gradient(100deg,#071426f2,#0b2440bb),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85') center/cover}
-    .hero-content{max-width:680px}.hero h2{font:500 clamp(2rem,4.5vw,3.7rem)/1.12 Georgia;margin:14px 0}.hero p{color:#d7e1ed;line-height:1.75}
-    .section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:44px 0 18px}.section-head h2{font:500 1.9rem Georgia;margin:0}.section-head span{color:var(--muted);font-size:.8rem}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-    .tile{background:#fff;border:1px solid #e5e9ef;border-radius:14px;padding:23px;text-decoration:none;box-shadow:0 8px 24px #0b20380a;transition:transform .2s,box-shadow .2s}
-    .tile:hover{transform:translateY(-5px);box-shadow:0 16px 32px #0b20381a}.ico{font-size:1.7rem;color:#b9873c}.tile h3{margin:12px 0 7px;font-size:1rem}.tile p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.55}
-    .notice{margin-top:25px;padding:17px 19px;border-left:4px solid #c99b4e;background:#fff8e9;color:#69542e;font-size:.9rem;line-height:1.65}
-    footer{background:#061326;color:#b6c2d2;text-align:center;padding:30px 18px;font-size:.82rem;line-height:1.8}
-    @media(max-width:680px){header{align-items:flex-start;flex-direction:column}nav{gap:14px}nav a{font-size:.8rem}.hero{min-height:280px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d35">
+  <meta name="description" content="Discover Saratha Matriculation Higher Secondary School in Modachur, Gobichettipalayam — a welcoming community where curiosity, character and learning thrive.">
+  <title>Saratha Matriculation Higher Secondary School | Learn. Grow. Lead.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <section class="intro" id="intro">
-    <div class="intro-inner">
-      <div class="crest" aria-hidden="true">S</div>
-      <div class="eyebrow">Learning · Character · Excellence</div>
-      <h1>SARATHA MATRICULATION<br>HIGHER SECONDARY SCHOOL</h1>
-      <div class="gold-rule"></div>
-      <p>Modachur, Gobichettipalayam<br>Welcome to our digital campus</p>
-      <button class="enter" id="enterButton">Enter Website&nbsp; ↗</button>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Saratha School home">
+        <span class="brand-mark" aria-hidden="true"><img src="assets/crest.svg" alt=""></span>
+        <span class="brand-copy"><strong>SARATHA</strong><small>MAT. HR. SEC. SCHOOL</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">Our school</a><a href="#campus">Campus</a><a href="#leadership">Leadership</a><a href="#learning">Learning</a>
+        <button class="nav-login" data-login="student">Portal login <span aria-hidden="true">↗</span></button>
+      </nav>
     </div>
-    <div class="intro-credit">A digital experience by <span class="tpg">TPG DEVELOPMENT</span> · TAMILAN PRO GAMEING</div>
-  </section>
-
-  <header>
-    <div class="brand">SARATHA SCHOOL<small>SCHOOL MANAGEMENT PORTAL</small></div>
-    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#modules">ERP Modules</a><a href="#notice">Project Notice</a></nav>
   </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-content">
-        <div class="eyebrow">Welcome to Saratha</div>
-        <h2>Every learner.<br>Every opportunity.</h2>
-        <p>A responsive digital portal concept for school administration, teachers, students and parents. Explore the proposed school ERP modules below.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Sunlit school campus with trees and a welcoming walkway"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> Modachur · Gobichettipalayam · Tamil Nadu</p>
+        <h1 id="hero-title">A brighter future<br>begins <em>together.</em></h1>
+        <p class="hero-intro">A place to discover your strengths, find your voice and grow into who you are meant to be.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#about">Discover Saratha <span aria-hidden="true">→</span></a><a class="text-link light-link" href="#campus">Explore our campus <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-note"><span class="note-line"></span><span>Curiosity in every classroom.<br>Confidence in every child.</span></div>
+      </div>
+      <div class="hero-bottom container"><span>EST. IN THE HEART OF GOBICHETTIPALAYAM</span><span class="scroll-hint">SCROLL TO EXPLORE <b>↓</b></span></div>
+    </section>
+
+    <section class="welcome section-pad" id="about">
+      <div class="container welcome-grid">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span></span> Welcome to Saratha</p>
+          <h2>Rooted in values.<br><em>Ready for tomorrow.</em></h2>
+          <p class="lead">At Saratha Matriculation Higher Secondary School, education is more than what happens in a classroom. It is the confidence to ask, the courage to try and the kindness to make a difference.</p>
+          <p>Located in Modachur, Gobichettipalayam, our school is a community where every learner is encouraged to explore ideas, build strong foundations and take pride in the person they are becoming.</p>
+          <a class="text-link" href="#learning">What makes us different <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="welcome-visual">
+          <img class="welcome-photo" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=85" alt="Students learning together in a bright classroom" loading="lazy">
+          <div class="image-caption"><span class="caption-number">01</span><span>Learning with purpose,<br>growing with confidence.</span></div>
+          <div class="welcome-accent" aria-hidden="true">S</div>
+        </div>
       </div>
     </section>
 
-    <div class="section-head" id="modules"><h2>School ERP Modules</h2><span>Portal preview</span></div>
-    <section class="grid">
-      <a class="tile" href="#" data-module="Admin Dashboard"><div class="ico">▦</div><h3>Admin Dashboard</h3><p>School overview and administration tools.</p></a>
-      <a class="tile" href="#" data-module="Student Management"><div class="ico">♙</div><h3>Student Management</h3><p>Student profiles, class and section records.</p></a>
-      <a class="tile" href="#" data-module="Teacher Portal"><div class="ico">✎</div><h3>Teacher Portal</h3><p>Teacher workspace and classroom tools.</p></a>
-      <a class="tile" href="#" data-module="Attendance"><div class="ico">✓</div><h3>Attendance</h3><p>Daily attendance interface for authorized staff.</p></a>
-      <a class="tile" href="#" data-module="Examinations and Results"><div class="ico">▤</div><h3>Examinations & Results</h3><p>Marks entry and report-card workflow.</p></a>
-      <a class="tile" href="#" data-module="Fees Management"><div class="ico">₹</div><h3>Fees Management</h3><p>Fee records and payment tracking interface.</p></a>
-      <a class="tile" href="#" data-module="Parent and Student Portal"><div class="ico">♡</div><h3>Parent & Student Portal</h3><p>Future space for approved family accounts.</p></a>
-      <a class="tile" href="#" data-module="Notices and Timetable"><div class="ico">▣</div><h3>Notices & Timetable</h3><p>School announcements and schedules.</p></a>
+    <section class="values-band" aria-label="Our guiding principles"><div class="container values-inner"><p><span>01</span> Strong foundations</p><i></i><p><span>02</span> Thoughtful curiosity</p><i></i><p><span>03</span> Character for life</p></div></section>
+
+    <section class="campus section-pad" id="campus">
+      <div class="container">
+        <div class="section-heading heading-row"><div><p class="eyebrow"><span></span> Space to learn and thrive</p><h2>More than a campus.<br><em>A place to belong.</em></h2></div><p class="heading-description">Every corner of a school can spark a new idea. Explore a few of the spaces that make learning an everyday adventure.</p></div>
+        <div class="campus-grid">
+          <article class="campus-card campus-card-large"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85" alt="Welcoming school building framed by green trees" loading="lazy"><div class="card-overlay"><span>01 / CAMPUS</span><h3>A welcoming place<br>to call your own.</h3></div></article>
+          <article class="campus-card"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=85" alt="Students collaborating during a classroom lesson" loading="lazy"><div class="card-overlay"><span>02 / CLASSROOMS</span><h3>Ideas take<br>shape here.</h3></div></article>
+          <article class="campus-card"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85" alt="Quiet library lined with books and reading spaces" loading="lazy"><div class="card-overlay"><span>03 / LIBRARY</span><h3>Open a book.<br>Open a world.</h3></div></article>
+          <article class="campus-card"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3 tac?auto=format&fit=crop&w=900&q=85" alt="Modern computer learning space" loading="lazy"><div class="card-overlay"><span>04 / DISCOVERY</span><h3>Learning for<br>a changing world.</h3></div></article>
+        </div>
+        <p class="image-note">Campus imagery is illustrative; photographs shown are royalty-free Unsplash images.</p>
+      </div>
     </section>
-    <div class="notice" id="notice"><strong>Development preview:</strong> This is a front-end HTML/CSS/JavaScript starter. The cards are demonstrations only; login, database, payments and real student records are not connected. Obtain written school approval and build a secure backend before live use. Replace the sample stock photos with school-approved photographs before publication.</div>
+
+    <section class="message-section" id="leadership">
+      <div class="container message-grid">
+        <div class="message-photo-wrap"><img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1000&q=85" alt="Educator smiling in a welcoming school environment" loading="lazy"><div class="photo-tag">LEARNING BEGINS<br>WITH BELONGING</div></div>
+        <div class="message-copy"><p class="eyebrow eyebrow-light"><span></span> A message from our leadership</p><h2>Every child has<br>a <em>spark.</em></h2><blockquote>“Our role is to create the space, guidance and encouragement for that spark to shine. We want our students to leave us not only prepared for their next step, but ready to meet it with confidence, compassion and curiosity.”</blockquote><div class="signature"><span class="signature-mark">S</span><span><strong>Principal</strong><small>Saratha Matriculation Higher Secondary School</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="learning section-pad" id="learning">
+      <div class="container">
+        <div class="section-heading learning-heading"><p class="eyebrow"><span></span> Learning that reaches further</p><h2>Room to explore.<br><em>Support to succeed.</em></h2><p class="heading-description">A strong education nurtures the whole person. Our school experience brings together academic foundations, practical skills and the confidence to keep growing.</p></div>
+        <div class="feature-grid">
+          <article class="feature"><span class="feature-num">01</span><div class="feature-icon" aria-hidden="true">✳</div><h3>Curious minds</h3><p>Encouraging thoughtful questions, active learning and a lifelong love of discovery.</p></article>
+          <article class="feature"><span class="feature-num">02</span><div class="feature-icon" aria-hidden="true">⌘</div><h3>Skills for tomorrow</h3><p>Creating opportunities to explore technology, collaborate and solve real-world problems.</p></article>
+          <article class="feature"><span class="feature-num">03</span><div class="feature-icon" aria-hidden="true">♡</div><h3>Character and care</h3><p>Building empathy, responsibility and respect in a supportive school community.</p></article>
+          <article class="feature"><span class="feature-num">04</span><div class="feature-icon" aria-hidden="true">↗</div><h3>Everyday growth</h3><p>Helping every student find their strengths and take the next step with confidence.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portal-section" id="portal"><div class="container portal-inner"><div><p class="eyebrow eyebrow-light"><span></span> School community</p><h2>Stay connected<br>to <em>what matters.</em></h2><p>Choose your portal to continue. Portal access is a design preview only; secure authentication and school records are not connected.</p></div><div class="portal-actions"><button class="portal-button" data-login="student"><span class="portal-icon">01</span><span><strong>Student portal</strong><small>For students and learners</small></span><b>↗</b></button><button class="portal-button" data-login="teacher"><span class="portal-icon">02</span><span><strong>Teacher portal</strong><small>For school staff</small></span><b>↗</b></button><button class="portal-button" data-login="parent"><span class="portal-icon">03</span><span><strong>Parent portal</strong><small>For parents and guardians</small></span><b>↗</b></button><button class="portal-button" data-login="admin"><span class="portal-icon">04</span><span><strong>Admin preview</strong><small>Demo interface, no live data</small></span><b>↗</b></button></div></div></section>
+
+    <section class="closing-cta"><div class="container closing-inner"><p class="eyebrow"><span></span> Saratha Matriculation Higher Secondary School</p><h2>Come grow <em>with us.</em></h2><p>Modachur, Gobichettipalayam, Erode District, Tamil Nadu, India</p><a class="button button-navy" href="#top">Back to top <span aria-hidden="true">↑</span></a></div></section>
   </main>
 
-  <footer>
-    SARATHA MATRICULATION HIGHER SECONDARY SCHOOL · MODACHUR, GOBICHETTIPALAYAM<br>
-    Designed & Developed by <span class="tpg">TPG DEVELOPMENT</span><br>
-    TAMILAN PRO GAMEING
-  </footer>
-  <script>
-    document.getElementById('enterButton').addEventListener('click',()=>document.getElementById('intro').classList.add('hide'));
-    document.querySelectorAll('[data-module]').forEach(card=>card.addEventListener('click',event=>{
-      event.preventDefault();
-      alert(card.dataset.module+' is a planned module. Secure login and backend features will be developed next.');
-    }));
-  </script>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark"><img src="assets/crest.svg" alt=""></span><span class="brand-copy"><strong>SARATHA</strong><small>MAT. HR. SEC. SCHOOL</small></span></a><p>Learn with purpose.<br>Grow with confidence.</p><div class="footer-location">MODACHUR · GOBICHETTIPALAYAM<br>ERODE DISTRICT · TAMIL NADU · INDIA</div></div><div class="container footer-bottom"><span>© <span id="year"></span> Saratha Matriculation Higher Secondary School</span><span>Developed by <strong>TPG DEVELOPMENT</strong> · <strong>TAMILAN PRO GAMEING</strong></span></div></footer>
+
+  <div class="modal" id="portal-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" aria-label="Close dialog" data-close-modal>×</button><p class="eyebrow"><span></span> Portal preview</p><h2 id="modal-title">Welcome back.</h2><p class="modal-description">This is a visual preview only. Login, student records, attendance, fees, results and dashboards are not connected to a backend.</p><form id="demo-form"><label for="demo-email">Email or user ID</label><input id="demo-email" type="text" autocomplete="username" placeholder="Enter a demo ID" required><label for="demo-password">Password</label><input id="demo-password" type="password" autocomplete="current-password" placeholder="Enter a demo password" required><button class="button button-navy modal-submit" type="submit">Preview portal <span aria-hidden="true">→</span></button></form><p class="demo-disclaimer" id="demo-status" aria-live="polite">Demo only — do not enter real credentials or personal information.</p></div>
+  </div>
 </body>
 </html>
